@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1ea;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+     cursor: url('https://cdn.cursors-4u.net/previews/woodstock-5060cac4-32.webp') 32 32, auto !important;
+}
+ 
+form {
+    background: #ffffff;
+    border: 1px solid #d8cdb8;
+    border-radius: 6px;
+    padding: 28px 32px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+ 
+form label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+ 
+form input {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+ 
+form input:focus {
+    outline: none;
+    border-color: #7a2e2e;
+}
+ 
+form input[type="submit"] {
+    margin-top: 20px;
+    background: #7a2e2e;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+ 
+form input[type="submit"]:hover {
+    background: #652424;
+}

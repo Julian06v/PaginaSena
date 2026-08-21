@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Reserva.css">
+</head>
+<body>
+<form id="reserva-form">
+    <label for="name">Nombre:</label>
+    <input type="text" id="name" name="name" required>
+    <label for="Telefono">Teléfono:</label>
+    <input type="tel" id="Telefono" name="Telefono" required>
+    <label for="Correo Electronico">Correo Electronico:</label>
+    <input type="email" id="CorreoElectronico" name="CorreoElectronico" required>
+    <label for="Movie">Pelicula:</label>
+    <input type="text" id="Movie" name="Movie" required>
+    <label for="Fecha">Fecha:</label>
+    <input type="date" id="Fecha" name="Fecha" required>
+    <label for="Hora">Hora:</label>
+    <input type="time" id="Hora" name="Hora" required>
+    <label for="Cantidad de boletos">Cantidad de boletos:</label>
+<input type="number" id="Cantidaddeboletos" name="Cantidaddeboletos" min="1" required>
+<input type="submit" value="Reservar">
+</form>
+
+
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="Reserva.js"></script>
+
+</html>
+
