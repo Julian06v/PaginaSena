@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -7,19 +9,21 @@
 body {
   background-color: rgb(242, 242, 233);
   min-height: 100vh;
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 320px);
   justify-content: center;
-  align-items: center;
-  font-family:'popins', sans-serif;
+  gap: 30px;
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 40px 0;
+  font-family: 'Montserrat', sans-serif;
   cursor: url('https://cdn.cursors-4u.net/css-previews/snoopy-pointing-c4a874ea-css.webp') 3 16, auto !important;
 
 }
 
 .card {
   display: flex;
-  max-width: 1000px;
-  width: 90%;
-  min-height: 450px;
+  flex-direction: column;
   background: white;
   border-radius: 20px;
   overflow: hidden;
@@ -27,8 +31,8 @@ body {
 }
 
 .card-image {
-  flex: 1;
-  min-height: 450px;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
 }
 
 .card-image img {
@@ -40,7 +44,7 @@ body {
 
 .card-content {
   flex: 1;
-  padding: 60px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -55,7 +59,7 @@ body {
 }
 
 h2 {
-  font-size: 34px;
+  font-size: 24px;
   margin-bottom: 20px;
   line-height: 1.2;
 }
@@ -72,7 +76,7 @@ p {
 }
 
 .new-price {
-  font-size: 32px;
+  font-size: 26px;
   font-weight: bold;
   color: #2e6f52;
   margin-right: 12px;
@@ -88,9 +92,9 @@ p {
   background-color: #2e6f52;
   color: white;
   border: none;
-  padding: 18px 36px;
+  padding: 14px 30px;
   border-radius: 30px;
-  font-size: 18px;
+  font-size: 16px;
   cursor: pointer;
   width: fit-content;
   text-decoration: none;

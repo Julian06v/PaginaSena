@@ -3,26 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snoopy & Charlie Brown - Reservar</title>
+    <title>Cartelera - Reservar</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<script>
+  const peliculas = [
+    ["Snoopy & Charlie Brown: Peanuts, La Película", "Sueña en grande junto a Snoopy, Charlie Brown y toda la pandilla.", "PeliculaCartelera.jpeg"],
+    ["Coco", "Miguel viaja a la Tierra de los Muertos para descubrir la historia de su familia.", "Coco.jpeg"],
+    ["Intensamente", "Alegría, Tristeza y las demás emociones guían los días de Riley.", "Intensamente.jpeg"],
+    ["Toy Story", "Woody y Buzz viven una aventura cuando los juguetes cobran vida.", "ToyStory.jpeg"],
+    ["Encanto", "La familia Madrigal vive en una casa mágica donde cada uno tiene un don.", "Encanto.jpeg"],
+    ["Mi Villano Favorito", "Gru planea el robo del siglo hasta que tres niñas cambian sus planes.", "MiVillanoFavorito.jpeg"]
+  ];
+  document.body.insertAdjacentHTML("beforeend", peliculas.map(([titulo, texto, imagen]) => `
   <div class="card">
     <div class="card-image">
-      <img src="PeliculaCartelera.jpeg" alt="Snoopy & Charlie Brown">
+      <img src="${imagen}" alt="${titulo}">
     </div>
     <div class="card-content">
       <span class="category">RESERVAR PELICULA</span>
-      <h2>Snoopy & Charlie Brown: Peanuts, La Película</h2>
-      <p>Sueña en grande junto a Snoopy, Charlie Brown y toda la pandilla.</p>
+      <h2>${titulo}</h2>
+      <p>${texto}</p>
       <div class="price">
         <span class="new-price">$14.000</span>
         <span class="old-price">$24.000</span>
       </div>
-      <a href="Reserva.html" class="add-cart">Reservar</a>
+      <a href="Reserva.html?pelicula=${encodeURIComponent(titulo)}&img=${imagen}" class="add-cart">Reservar</a>
     </div>
-  </div>
+  </div>`).join(""));
+</script>
 
 </body>
 </html>

@@ -1,5 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Montserrat', sans-serif;
     background: #f4f1ea;
     display: flex;
     justify-content: center;
@@ -7,34 +9,35 @@ body {
      cursor: url('https://cdn.cursors-4u.net/previews/woodstock-5060cac4-32.webp') 32 32, auto !important;
 }
  
-form {
+form, .ticket {
     background: #ffffff;
     border: 1px solid #d8cdb8;
     border-radius: 6px;
-    padding: 28px 32px;
-    width: 320px;
+    padding: 36px 40px;
+    width: 440px;
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
  
 form label {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: bold;
-    margin-top: 12px;
+    margin-top: 14px;
     margin-bottom: 4px;
 }
  
-form input {
-    padding: 8px 10px;
-    font-size: 14px;
+form input, form select {
+    padding: 12px 14px;
+    font-size: 16px;
+    font-family: inherit;
     border: 1px solid #cfcfcf;
     border-radius: 4px;
     width: 100%;
     box-sizing: border-box;
 }
  
-form input:focus {
+form input:focus, form select:focus {
     outline: none;
     border-color: #7a2e2e;
 }
@@ -44,11 +47,88 @@ form input[type="submit"] {
     background: #7a2e2e;
     color: #fff;
     border: none;
-    padding: 10px;
+    padding: 16px;
+    font-size: 17px;
     font-weight: bold;
     cursor: pointer;
 }
  
 form input[type="submit"]:hover {
     background: #652424;
+}
+
+#asientos {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 4px;
+}
+
+#asientos::before {
+    content: "PANTALLA";
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 3px;
+    background: #d8cdb8;
+    border-radius: 4px;
+    padding: 4px;
+    margin-bottom: 8px;
+}
+
+#asientos:empty::before {
+    content: "Elige fecha y hora para ver la sala";
+}
+
+form button, form i {
+    border: 1px solid #cfcfcf;
+    border-radius: 4px 4px 8px 8px;
+    background: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    padding: 12px 0;
+    cursor: pointer;
+}
+
+form i {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    margin: 0 4px 0 10px;
+    vertical-align: middle;
+}
+
+.leyenda {
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.sel {
+    background: #7a2e2e;
+    border-color: #7a2e2e;
+    color: #fff;
+}
+
+.ocupado {
+    background: #d8cdb8;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.ticket:empty {
+    display: none;
+}
+
+.ticket h2 {
+    color: #7a2e2e;
+    font-size: 22px;
+}
+
+.ticket p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.ticket svg {
+    align-self: center;
 }
